@@ -21,6 +21,11 @@ namespace LorrdySubject
             HandleUnitTakeDamage(attackedUnit: args.AttackedUnitId, attackingUnit: args.AttackingUnitId);
         }
 
+        /// <summary>
+        /// Checks if a lord is damaged
+        /// </summary>
+        /// <param name="attackedUnit"></param>
+        /// <param name="attackingUnit"></param>
         private static void HandleUnitTakeDamage(int attackedUnit, int attackingUnit)
         {
             //If mod isn't enabled, just do nothing

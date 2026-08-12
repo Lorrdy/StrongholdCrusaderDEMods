@@ -10,7 +10,7 @@ using System;
 namespace LorrdySubject
 {
     [BepInDependency("000shcdese", BepInDependency.DependencyFlags.HardDependency)]
-    [BepInPlugin("LorrdySubject", "Lorrdy Subject", "1.0.4")]
+    [BepInPlugin("LorrdySubject", "Lorrdy Subject", "1.1.0")]
     public class Plugin : BaseUnityPlugin
     {
         public static LobbySettingsViewModel LobbySettingsViewModel { get; private set; }
