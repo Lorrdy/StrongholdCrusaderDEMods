@@ -36,13 +36,6 @@ namespace LorrdyAISharesGold
         {
             GamePlayerManagerAPI playerManager = GamePlayerManagerAPI.Instance;
             int[] playersID = playerManager.GetAlivePlayerIds();
-
-            //TODO playersID starts with 0, but player 0 is not real
-            for (int i = 0; i < playersID.Length; i++)
-            {
-                playersID[i] = playersID[i] + 1;
-            }
-
             uint[] playersGold = new uint[playersID.Length];
 
             for (int i = 0; i < playersID.Length; i++)

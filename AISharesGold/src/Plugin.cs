@@ -9,7 +9,7 @@ using SHCDESE.API;
 namespace LorrdyAISharesGold
 {
     [BepInDependency("000shcdese", BepInDependency.DependencyFlags.HardDependency)]
-    [BepInPlugin("LorrdyAISharesGold", "Lorrdy AI Shares Gold", "1.0.1")]
+    [BepInPlugin("LorrdyAISharesGold", "Lorrdy AI Shares Gold", "1.0.2")]
     public class Plugin : BaseUnityPlugin
     {
         public static LobbySettingsViewModel LobbySettingsViewModel { get; private set; }
