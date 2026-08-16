@@ -23,6 +23,9 @@ namespace LorrdyAISharesGold
                 return;
             }
 
+            if (!Plugin.LobbySettingsViewModel.ModEnabled)
+                return;
+
             Log.Information("Map started, starting timer");
 
             // Get the engine instance.
@@ -34,6 +37,9 @@ namespace LorrdyAISharesGold
 
         internal static void OnTimerCallback() 
         {
+            if (!Plugin.LobbySettingsViewModel.ModEnabled)
+                return;
+
             GamePlayerManagerAPI playerManager = GamePlayerManagerAPI.Instance;
             int[] playersID = playerManager.GetAlivePlayerIds();
             uint[] playersGold = new uint[playersID.Length];
