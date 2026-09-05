@@ -9,7 +9,7 @@ using SHCDESE.API;
 namespace LorrdyAISharesGold
 {
     [BepInDependency("000shcdese", BepInDependency.DependencyFlags.HardDependency)]
-    [BepInPlugin("LorrdyAISharesGold", "Lorrdy AI Shares Gold", "1.0.2")]
+    [BepInPlugin("LorrdyAISharesGold", "Lorrdy AI Shares Gold", "1.0.3")]
     public class Plugin : BaseUnityPlugin
     {
         public static LobbySettingsViewModel LobbySettingsViewModel { get; private set; }
@@ -22,7 +22,7 @@ namespace LorrdyAISharesGold
 
             GameXAMLManagerAPI.Instance.RegisterLobbyModSettings(
                 plugin: this,
-                modName: "Lorrdy AI Shares Gold",
+                modName: "L. AI Shares Gold",
                 viewModel: LobbySettingsViewModel,
                 xamlSourceFile:"XAMLResources/LorrdyAISharesGoldSettings.xaml"
             );
@@ -31,14 +31,13 @@ namespace LorrdyAISharesGold
             CrusaderLibrary.Instance.LibraryLoaded += OnLibraryLoaded;
         }
 
-        private void OnLibraryLoaded(IntPtr moduleHandle, ReadOnlySpan<byte> memory)
+        private void OnLibraryLoaded(CrusaderLibraryLoadContext context)
         {
             Logger.LogInfo("Game Library Loaded! APIs are now safe to use.");
 
             // Register events and initialize logic here
             InitializeGameLogic();
         }
-
             
         private void InitializeGameLogic()
         {

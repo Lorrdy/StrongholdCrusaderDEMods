@@ -42,7 +42,7 @@ namespace LorrdyAISharesGold
 
             GamePlayerManagerAPI playerManager = GamePlayerManagerAPI.Instance;
             int[] playersID = playerManager.GetAlivePlayerIds();
-            uint[] playersGold = new uint[playersID.Length];
+            int[] playersGold = new int[playersID.Length];
 
             for (int i = 0; i < playersID.Length; i++)
             {

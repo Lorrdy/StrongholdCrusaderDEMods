@@ -10,7 +10,7 @@ using System;
 namespace LorrdySubject
 {
     [BepInDependency("000shcdese", BepInDependency.DependencyFlags.HardDependency)]
-    [BepInPlugin("LorrdySubject", "Lorrdy Subject", "1.1.0")]
+    [BepInPlugin("LorrdySubject", "Lorrdy Subject", "1.1.1")]
     public class Plugin : BaseUnityPlugin
     {
         public static LobbySettingsViewModel LobbySettingsViewModel { get; private set; }
@@ -23,7 +23,7 @@ namespace LorrdySubject
 
             GameXAMLManagerAPI.Instance.RegisterLobbyModSettings(
                 plugin: this,
-                modName: "Lorrdy Subject",
+                modName: "L. Subject",
                 viewModel: LobbySettingsViewModel,
                 xamlSourceFile:"XAMLResources/LorrdySubjectSettings.xaml"
             );
@@ -32,7 +32,7 @@ namespace LorrdySubject
             CrusaderLibrary.Instance.LibraryLoaded += OnLibraryLoaded;
         }
 
-        private void OnLibraryLoaded(IntPtr moduleHandle, ReadOnlySpan<byte> memory)
+        private void OnLibraryLoaded(CrusaderLibraryLoadContext context)
         {
             Logger.LogInfo("Game Library Loaded! APIs are now safe to use.");
 

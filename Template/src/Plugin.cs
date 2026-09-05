@@ -32,7 +32,7 @@ namespace __GUID__
             CrusaderLibrary.Instance.LibraryLoaded += OnLibraryLoaded;
         }
 
-        private void OnLibraryLoaded(IntPtr moduleHandle, ReadOnlySpan<byte> memory)
+        private void OnLibraryLoaded(CrusaderLibraryLoadContext context)
         {
             Logger.LogInfo("Game Library Loaded! APIs are now safe to use.");
 
