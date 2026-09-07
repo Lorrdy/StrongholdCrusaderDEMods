@@ -14,7 +14,7 @@ echo Package now
 
 ..\tools\SDK-Workshop-Packager\SHCDESE.WorkshopPackager.exe ^
     -s "workshop\package" ^
-    -o "workshop\Releases\mod.map"
+    -o "workshop\Releases\__GUID__.map"
 
 echo Package complete.
 

@@ -1,6 +1,6 @@
 @echo off
 
-if not exist "workshop\Releases\mod.map" (
+if not exist "workshop\Releases\LorrdyControlAI.map" (
     echo mod not found!
     echo Maybe you need to repack it first.
     goto not_found
